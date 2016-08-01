@@ -10,16 +10,7 @@ Welcome to the ICDAT30 wiki!
 | popfish的算法路       |http://blog.csdn.net/u011095253||
 | —{Problem Sets}—       |https://vinsinin.wordpress.com/||
 |        |http://articles.leetcode.com/||
-CH       
-Ref: (返回主页 爱做饭的小莹子) 
-Ref: () 
-Ref: () 
-
-ENG
-Ref: (—{Problem Sets}—)     
-Ref: 
-
-Alg: http://www.cnblogs.com/daoluanxiaozi/
+|        |http://articles.leetcode.com/||
 
 Tips: 
 n22 Generate Parentheses ![](http://i.stack.imgur.com/heAM3.png)
