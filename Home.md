@@ -11,6 +11,7 @@ Welcome to the ICDAT30 wiki!
 | LeetCode题解   |https://siddontang.gitbooks.io/leetcode-solution/content/||
 | popfish的算法路 |http://blog.csdn.net/u011095253||
 | —{Problem Sets}— |https://vinsinin.wordpress.com/||
+|Top 10 Algorithms for Coding Interview|http://www.programcreek.com/2012/11/top-10-algorithms-for-coding-interview/||
 |        |http://articles.leetcode.com/||
 
 Tips: 
