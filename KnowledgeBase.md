@@ -6,4 +6,4 @@
 |递归算法详解|http://chenqx.github.io/2014/09/29/Algorithm-Recursive-Programming/|-------|
 |KMP算法详解|http://www.matrix67.com/blog/archives/115|-------|
 |Knuth–Morris–Pratt(KMP) Pattern Matching(Substring search)|https://www.youtube.com/watch?v=GTJr8OvyEVQ|-------|
-|-----|:--:|-------|
+|JVM学习|http://www.cnblogs.com/kubixuesheng/category/782358.html|-------|
