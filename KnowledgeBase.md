@@ -8,3 +8,4 @@
 |Knuth–Morris–Pratt(KMP) Pattern Matching(Substring search)|https://www.youtube.com/watch?v=GTJr8OvyEVQ|-------|
 |JVM学习|http://www.cnblogs.com/kubixuesheng/category/782358.html|-------|
 |面试相关的优质资源|http://www.kancloud.cn/kancloud/data-structure-and-algorithm-notes/73135||
+|Coursera Archive|https://github.com/panyang/coursera-archive/blob/master/coursera_archive.md#algorithm|
